@@ -1,0 +1,10 @@
+                          Research Question: Which zipcode has maximum number of inspections?                           
+
+
+  Obs  Inspection_Address_Zipcode  Num of Observations  PERCENT
+-----  --------------------------  -------------------  -------
+    1                       94109                    6    42.86
+    2                       94110                    4    28.57
+    3                       94103                    3    21.43
+    4                       94107                    1     7.14
+

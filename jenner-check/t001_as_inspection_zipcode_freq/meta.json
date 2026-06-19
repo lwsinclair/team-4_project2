@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_as_inspection_zipcode_freq",
+  "source_file": "STAT6250-01_w18-team-4_project2_data_analysis_by_AS.sas",
+  "source_blob_sha": "41e0314dfb7d6bb44b88f813fb2ece245d60931c",
+  "source_commit": "10886caea55b553ee6b26697e474749c75986264",
+  "tier": "real_data",
+  "notes": "AS research question 1: rank zipcodes by inspection count. Verbatim PROC FREQ (out=Count, list) -> PROC SORT (descending count) -> PROC PRINT (obs=5, label). Real raw dataset is XLSX over HTTP; a 15-row inline sample of Inspection_Number/Inspection_Address_Zipcode is supplied in autoexec.sas."
+}

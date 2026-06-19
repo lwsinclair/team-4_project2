@@ -1,0 +1,10 @@
+                              Research Question: Top 5 Fire Prevention Districts in 2016.                               
+
+
+Fire_Prevention_District  Num of Observations  Num of Observations Occupy Total Amount
+------------------------  -------------------  ---------------------------------------
+04                                          6                                    42.86
+01w                                         3                                    21.43
+03                                          3                                    21.43
+05                                          2                                    14.29
+

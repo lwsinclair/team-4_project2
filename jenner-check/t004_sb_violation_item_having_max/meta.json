@@ -1,0 +1,8 @@
+{
+  "bundle": "t004_sb_violation_item_having_max",
+  "source_file": "STAT6250-01_w18-team-4_project2_data_analysis_by_SB.sas",
+  "source_blob_sha": "16ebab4bdddbccc702826ff5d9ad29dab3b199a8",
+  "source_commit": "10886caea55b553ee6b26697e474749c75986264",
+  "tier": "real_data",
+  "notes": "SB research question 3: item responsible for max violation per supervisor district, per year, combined with UNION. Verbatim PROC SQL with HAVING VC=(select max(VC) from (derived grouped table)). Real raw datasets are XLSX over HTTP; inline samples of Fire_Violations_2016_raw/2017_raw (Violation_Number/Supervisor_District/Violation_Item) supplied in autoexec.sas."
+}

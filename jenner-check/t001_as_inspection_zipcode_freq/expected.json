@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-06-19T14:54:56.845162Z",
+  "_captured_run_id": "r_019ee06045bf78d3aa8355f762b3ba25",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Output dataset Count has 4 observations and 3 variables.",
+    "NOTE: Wrote Inspection_Count_Desc (4 rows, 3 columns).",
+    "NOTE: PROC PRINT completed: 4 observations printed, 3 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

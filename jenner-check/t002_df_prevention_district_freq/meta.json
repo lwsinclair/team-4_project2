@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_df_prevention_district_freq",
+  "source_file": "STAT6250-01_w18-team-4_project2_data_analysis_by_DF.sas",
+  "source_blob_sha": "13b4a78b960a0c3fc6ca457749572c295c1329c7",
+  "source_commit": "10886caea55b553ee6b26697e474749c75986264",
+  "tier": "real_data",
+  "notes": "DF research question 1: top Fire Prevention Districts in 2016. Verbatim PROC FREQ (out=Count, list) -> PROC SORT (descending Count) -> PROC PRINT (obs=5, label, Noobs). Real raw dataset is XLSX over HTTP; a 14-row inline sample of Inspection_Number/Fire_Prevention_District is supplied in autoexec.sas."
+}

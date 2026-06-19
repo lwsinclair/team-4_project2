@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-06-19T14:56:19.936311Z",
+  "_captured_run_id": "r_019ee0617e5e7691a67458b48766da6c",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote Fire_Violations_2016_raw (9 rows, 3 columns).",
+    "NOTE: Wrote Fire_Violations_2017_raw (6 rows, 3 columns).",
+    "NOTE: PROC SQL statement used."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
